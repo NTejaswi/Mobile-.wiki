@@ -1,2 +1,2 @@
 Welcome to the Mobile- wiki!
-![](Mobile-/Lab2/Screenshots/Capture.PNG)
+![](https://github.com/NTejaswi/Mobile-/blob/master/Lab2/Screenshots/Capture.PNG)
